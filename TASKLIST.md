@@ -7,7 +7,7 @@ It is automatically updated by dev0 as tasks are completed.
 
 ## Phase 1
 
-- [ ] ⏳ **Define Data Models and Storage Utility**
+- [x] ⏳ **Define Data Models and Storage Utility**
   Create TypeScript interfaces for `Subject` (id, name, color) and `StudySession` (id, subjectId, date, duration, topic, isCompleted). Implement a `useLocalStorage` hook or a simple storage service to handle CRUD operations for these entities. Create a central Context or Store to expose this data to the app.
 
 ## Phase 2
